@@ -1,6 +1,10 @@
 imports:
+  - path: github.com/uncinq/architectify-theme/v2
+
   # Content
   # -> Hugolify content types and taxonomies available https://www.hugolify.io/docs/sections/
+  - path: github.com/hugolify/hugolify-theme-projects/v2
+  - path: github.com/hugolify/hugolify-theme-projects-types/v2
 
   # Core theme
   - path: github.com/hugolify/hugolify-theme/v2

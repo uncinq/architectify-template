@@ -11,6 +11,6 @@
     "postcss-custom-media": "^10",
     "postcss-import": "^16.0.0"
   },
-  "name": "hugolify-template",
+  "name": "architectify-template-v2",
   "version": "0.1.0"
 }
