@@ -1,8 +1,8 @@
-# Hugolify template
+# Architectify template
 
 > Is a Github template for build easily a fast, accessible friendly and low carbon website!
 
-[![Hugolify](https://github.com/user-attachments/assets/1c96381d-9bf3-43a1-b1db-a6f5745042ae)](https://www.hugolify.io)
+![architectify](https://user-images.githubusercontent.com/4457294/220885384-8a73d9d4-09fe-4f49-b0d8-6b62e31ad211.png)
 
 ## Live demos
 
