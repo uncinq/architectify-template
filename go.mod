@@ -13,9 +13,9 @@ require (
 	github.com/hugolify/hugolify-theme-projects-types/v2 v2.1.0 // indirect
 	github.com/hugolify/hugolify-theme-projects/v2 v2.3.0 // indirect
 	github.com/hugolify/hugolify-theme/v2 v2.84.0 // indirect
-	github.com/lucide-icons/lucide v0.265.1-0.20261203062639-8e3f283942b7 // indirect
+	github.com/lucide-icons/lucide v0.265.1-0.20261207145600-e284334dbe0a // indirect
 	github.com/midzer/tobii v3.2.1+incompatible // indirect
-	github.com/orestbida/cookieconsent v3.3.0+incompatible // indirect
+	github.com/orestbida/cookieconsent v3.3.1+incompatible // indirect
 	github.com/simple-icons/simple-icons v0.0.0-20260607021030-c3777a7e48a5 // indirect
 	github.com/uncinq/architectify-theme/v2 v2.0.0 // indirect
 )
