@@ -11,6 +11,7 @@ require (
 	github.com/hugolify/hugolify-theme-icons v1.9.0 // indirect
 	github.com/hugolify/hugolify-theme-icons-lucide v1.0.0 // indirect
 	github.com/hugolify/hugolify-theme-icons-simple-icons v1.0.0 // indirect
+	github.com/hugolify/hugolify-theme-persons-places/v2 v2.7.0 // indirect
 	github.com/hugolify/hugolify-theme-persons/v2 v2.17.0 // indirect
 	github.com/hugolify/hugolify-theme-places/v2 v2.10.0 // indirect
 	github.com/hugolify/hugolify-theme-posts-authors/v2 v2.6.0 // indirect
@@ -19,6 +20,7 @@ require (
 	github.com/hugolify/hugolify-theme-posts/v2 v2.9.2 // indirect
 	github.com/hugolify/hugolify-theme-projects-types/v2 v2.1.0 // indirect
 	github.com/hugolify/hugolify-theme-projects/v2 v2.3.0 // indirect
+	github.com/hugolify/hugolify-theme-publications-categories/v2 v2.4.0 // indirect
 	github.com/hugolify/hugolify-theme-publications/v2 v2.8.0 // indirect
 	github.com/hugolify/hugolify-theme/v2 v2.84.0 // indirect
 	github.com/lucide-icons/lucide v0.265.1-0.20261203062639-8e3f283942b7 // indirect

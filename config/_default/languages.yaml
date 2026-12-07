@@ -1,11 +1,11 @@
-# fr:
-#   locale: fr
-#   label: Français
-#   title: Demo Hugolify
-#   weight: 2
+fr:
+  locale: fr
+  label: Français
+  title: Demo Architectify
+  # weight: 2
 
-en:
-  locale: en
-  label: English
-  title: Hugolify demo
-  weight: 1
+# en:
+#   locale: en
+#   label: English
+#   title: Architectify demo
+#   weight: 1

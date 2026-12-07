@@ -8,9 +8,10 @@ imports:
   - path: github.com/hugolify/hugolify-theme-posts-categories/v2
   - path: github.com/hugolify/hugolify-theme-posts-tags/v2
   - path: github.com/hugolify/hugolify-theme-posts/v2
-  - path: github.com/hugolify/hugolify-theme-places/v2
   - path: github.com/hugolify/hugolify-theme-publications/v2
+  - path: github.com/hugolify/hugolify-theme-persons-places/v2
   - path: github.com/hugolify/hugolify-theme-persons/v2
+  - path: github.com/hugolify/hugolify-theme-places/v2
 
   # Content
   # -> Hugolify content types and taxonomies available https://www.hugolify.io/docs/sections/
