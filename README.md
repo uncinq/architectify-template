@@ -57,9 +57,9 @@ Each styling module ships its own PostCSS config (`postcss.config.cjs`), the pro
 
 See [hugolify-theme](https://github.com/Hugolify/hugolify-theme) for the full architecture and how to build your own module.
 
-## Hugolify v1
+## Architectify v1
 
-The v1 template (Bootstrap bundled in `hugolify-theme`) lives on the [`v1` branch](https://github.com/hugolify/hugolify-template/tree/v1).
+The v1 template (Bootstrap bundled in `hugolify-theme`) lives on the [`v1` branch](https://github.com/uncinq/architectify-template/tree/v1).
 
 To move an existing v1 project to v2, follow the [migration guide](https://www.hugolify.io/docs/getting-started/migration/).
 

@@ -1,10 +1,10 @@
 {
-  "name": "hugolify-template",
+  "name": "architectify-template",
   "version": "2.0.0",
-  "homepage": "https://www.hugolify.io",
-  "repository": "https://github.com/hugolify/hugolify-template",
+  "homepage": "https://www.architectify.io",
+  "repository": "https://github.com/uncinq/architectify-template",
   "bugs": {
-    "url": "https://github.com/hugolify/hugolify-template/issues"
+    "url": "https://github.com/uncinq/architectify-template/issues"
   },
   "author": {
     "email": "sebousan@gmail.com",

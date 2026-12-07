@@ -11,6 +11,6 @@
     "postcss-custom-media": "^10",
     "postcss-import": "^16.0.0"
   },
-  "name": "architectify-template-v2",
+  "name": "architectify-template",
   "version": "0.1.0"
 }
