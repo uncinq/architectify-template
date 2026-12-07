@@ -48,5 +48,7 @@ github.com/simple-icons/simple-icons v0.0.0-20260607021030-c3777a7e48a5 h1:KMtcH
 github.com/simple-icons/simple-icons v0.0.0-20260607021030-c3777a7e48a5/go.mod h1:oOgUUt8yVYOso/wEBi2ojfZP2MU/xxiNccIpaE+jCvE=
 github.com/uncinq/architectify-example-site/v2 v2.0.0 h1:DVY0uI+oSRDcG1yfskFAKAfayjtppZ+hoDhk2CuHWjU=
 github.com/uncinq/architectify-example-site/v2 v2.0.0/go.mod h1:ERh4ZQhpp+kxJJAerb8S64T6NaPtNPhdwb96+PoEQtE=
+github.com/uncinq/architectify-example-site/v2 v2.1.0 h1:b8778nkGdYrHLANMHwItoOro0igZ3v07t/W/BZ7hAIE=
+github.com/uncinq/architectify-example-site/v2 v2.1.0/go.mod h1:ERh4ZQhpp+kxJJAerb8S64T6NaPtNPhdwb96+PoEQtE=
 github.com/uncinq/architectify-theme/v2 v2.0.0 h1:1lC59Wa6M8W41/oOzp4L2n158bUnZm0I267uTVBmvJE=
 github.com/uncinq/architectify-theme/v2 v2.0.0/go.mod h1:8U5wzzF1BsGmOV0qb1xL/L8CYUKbQyA7w5MuUGQ/h2k=

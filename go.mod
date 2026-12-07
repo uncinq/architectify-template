@@ -27,6 +27,6 @@ require (
 	github.com/midzer/tobii v3.2.1+incompatible // indirect
 	github.com/orestbida/cookieconsent v3.3.0+incompatible // indirect
 	github.com/simple-icons/simple-icons v0.0.0-20260607021030-c3777a7e48a5 // indirect
-	github.com/uncinq/architectify-example-site/v2 v2.0.0 // indirect
+	github.com/uncinq/architectify-example-site/v2 v2.1.0 // indirect
 	github.com/uncinq/architectify-theme/v2 v2.0.0 // indirect
 )
