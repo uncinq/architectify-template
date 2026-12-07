@@ -1,1 +1,6 @@
 _merge: deep
+page:
+  projects: /projets/:slug/
+  posts: /actualites/:slug/
+  places: /bureaux/:slug/
+  persons: /equipe/:slug/
